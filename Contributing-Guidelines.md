@@ -10,10 +10,12 @@ The very first step to carry out is to have the repository cloned to your local 
 - We follow a rebase strategy to update your local branch with the latest changes that took place in the upstream repository.
 - Fire in `npm link` which creates a symlink by which you can access `mevn` globally from the terminal.
 - Now you can start working on your favourite feature :clap:
+> Contributing helps people and makes the world simply a better place, without contributors this project would cease to exist.
 
 ## The Codebase
 
 `Mevn-CLI` is written in JavaScript (Node.js) following the Es6 semantics. It requires you to have familiarity with the language constructs as well as the Ecmascript standards like arrow functions.
 We use [commander.js](https://www.npmjs.com/package/commander) as the argument parser. You can find an `index.js` file within the `bin` directory relative to the root repository where configuration
-for the entire tool resides. Just spend some time familiarising yourself with this file as it would give you an idea about the entire project hierarchy as all the action handlers are brought about 
-and invoked here. 
+for the entire tool resides. Just spend some time familiarising yourself with this file as it would give you an idea about the entire project hierarchy where all action handlers are brought about and invoked.
+
+ 
