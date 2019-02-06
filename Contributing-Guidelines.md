@@ -20,6 +20,8 @@ for the entire tool resides. Just spend some time familiarising yourself with th
 
 The tool creates a `mevn.json` file at the root path where the new project is bootstrapped which holds the `<project-name>` as provided by the user.
 
-`Mevn-CLI` offers dedicated commands to deal with both the client and server side parts. When it comes to the Front End part Developers have the provision to create new components with ease or add his favourite dependency on the go without leaving the terminal. All he has to do is fire in the respective command, sit back and relax while the dependencies get installed if that's the case. If you have worked on Vue.js before you may remember the pain that you faced while adding vuetify to your existing project or providing support state management with vuex store.  
+`Mevn-CLI` offers dedicated commands to deal with both the client and server side parts. When it comes to the Front End part Developers have the provision to create new components with ease or add his favourite dependency on the go without leaving the terminal. All he has to do is fire in the respective command, sit back and relax while the dependencies get installed if that's the case. If you have worked on Vue.js before you may remember the pain that you faced while adding vuetify to your existing project or providing support state management with vuex store. 
+
+For the server side part, `Mevn-CLI` provides out of the box support for the MVC (Model-View-Controlller) architecture where in which one can create model, controller and DB configuration files with ease. The user will be presented with all the 4 basic CRUD operations on top of which he can build upon. Deploy your web-apps to Heroku platforms with ease within your Docker containers.
 
  
