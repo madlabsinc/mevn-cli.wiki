@@ -1,1 +1,21 @@
-# Contributing Guidelines
+# Contributing to MEVN-CLI
+
+First of all, Thank you for showing interest in `Mevn-CLI`. This page walks you through all the necessary local development setup required if you are contributing to the codebase as well as the Docs.
+
+## Local Development setup
+
+The very first step to carry out is to have the repository cloned to your local machine.
+
+- Fork and clone the `mevn-cli` repository.
+- Open up your terminal and navigate to the `mevn-cli` repo directory.
+- Set up the upstream repository as `git remote add upstream https://github.com/madlabsinc/mevn-cli`.
+- We follow a rebase strategy to update your local branch with the latest changes that took place in the upstream repository.
+- Fire in `npm link` which creates a symlink by which you can access `mevn` globally from the terminal.
+- Now you can start working on your favourite feature :clap:
+
+## The Codebase
+
+`Mevn-CLI` is written in JavaScript (Node.js) following the Es6 semantics. It requires you to have familiarity with the language constructs as well as the Ecmascript standards like arrow functions.
+We use [commander.js](https://www.npmjs.com/package/commander) as the argument parser. You can find an `index.js` file within the `bin` directory relative to the root repository where configuration
+for the entire tool resides. Just spend some time familiarising yourself with this file as it would give you an idea about the entire project hierarchy as all the action handlers are brought about 
+and invoked here. 
