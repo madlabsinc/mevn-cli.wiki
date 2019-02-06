@@ -1,5 +1,3 @@
-# Contributing to MEVN-CLI
-
 First of all, Thank you for showing interest in `Mevn-CLI`. This page walks you through all the necessary local development setup required if you are contributing to the codebase as well as the Docs.
 
 ## Local Development setup
