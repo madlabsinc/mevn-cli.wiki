@@ -37,6 +37,14 @@ via a ui which would be running locally.
 - Difficulty level: medium
 - Potential mentors: Ajo John
 
+### Provide support for prisma DB tool
+
+Prisma replaces traditional ORMs and custom data access layers with a universal database abstraction used via the Prisma client. It provides Type-safe database access including filters, aggregations, pagination and transactions. 
+
+- Required knowledge: JavaScript
+- Difficulty level: medium
+- Potential mentors: Ajo John, James George
+
 ### Your own idea
 
 The above projects are just suggestions --- it is also very good to suggest a project idea of your own if you have something in mind that you want to do. Ask people on the [gitter channel](https://gitter.im/MEVN-cli/community) for suggestions in this case.
