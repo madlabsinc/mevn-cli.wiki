@@ -45,7 +45,7 @@ Prisma replaces traditional ORMs and custom data access layers with a universal 
 - Difficulty level: medium
 - Potential mentors: Ajo John, James George
 
-### Provision for any popular server side framework
+### Choose between any popular server side framework
 
 Currently, `Mevn-CLI` supports only express.js when it comes to the server side framework. But there other frameworks growing in popularity just like Hapi.js, Sails.js etc.
 
