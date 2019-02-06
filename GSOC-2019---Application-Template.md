@@ -1,5 +1,5 @@
 
-Be sure to read through the [[GSoC 2019 Student Instructions]](https://google.github.io/gsocguides/student/) first!
+Be sure to read through the [GSoC 2019 Student Instructions](https://google.github.io/gsocguides/student/) first!
 
 Writing your proposal
 ---------------------
