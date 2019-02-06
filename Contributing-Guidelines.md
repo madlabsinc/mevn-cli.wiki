@@ -18,4 +18,8 @@ The very first step to carry out is to have the repository cloned to your local 
 We use [commander.js](https://www.npmjs.com/package/commander) as the argument parser. You can find an `index.js` file within the `bin` directory relative to the root repository where configuration
 for the entire tool resides. Just spend some time familiarising yourself with this file as it would give you an idea about the entire project hierarchy where all action handlers are brought about and invoked.
 
+The tool creates a `mevn.json` file at the root path where the new project is bootstrapped which holds the `<project-name>` as provided by the user.
+
+`Mevn-CLI` offers dedicated commands to deal with both the client and server side parts. When it comes to the Front End part Developers have the provision to create new components with ease or add his favourite dependency on the go without leaving the terminal. All he has to do is fire in the respective command, sit back and relax while the dependencies get installed if that's the case. If you have worked on Vue.js before you may remember the pain that you faced while adding vuetify to your existing project or providing support state management with vuex store.  
+
  
