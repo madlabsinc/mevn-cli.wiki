@@ -24,4 +24,6 @@ The tool creates a `mevn.json` file at the root path where the new project is bo
 
 For the server side part, `Mevn-CLI` provides out of the box support for the MVC (Model-View-Controlller) architecture where in which one can create model, controller and DB configuration files with ease. The user will be presented with all the 4 basic CRUD operations on top of which he can build upon. Deploy your web-apps to Heroku platforms with ease within your Docker containers.
 
+Action handlers (Method to be invoked on firing in the respective command)can be found within `lib/commands` directory relative to the root repository. We follow a file naming convention that is self explanatory for the action handlers. For instance, you can find `addPackagelib.js` which contains the action handler for `add:package` command.
+
  
