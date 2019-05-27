@@ -9,7 +9,7 @@ The very first step to carry out is to have the repository cloned to your local 
 - Add the remote upstream repository with `git remote add upstream https://github.com/madlabsinc/mevn-cli`.
 - Follow a rebase strategy to update your local branch with the latest changes happened in the upstream repository.
 - Install the dependencies with `npm install`.
-- Now run `npm run compile` by which `babel` transpiles the existing `es6` code to `es5` within a `lib` directory.
+- Now run `npm run compile` by which `babel` transpiles the existing `es6` code to `es5` that can be found within a `lib` directory.
 - Fire in `npm link` which creates a symlink by which you can access `mevn` globally from the terminal.
 - Now you can start working on your favourite feature :clap:
 > Contributing helps people and makes the world simply a better place, without contributors this project would cease to exist.
