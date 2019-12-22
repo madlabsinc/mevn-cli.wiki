@@ -63,9 +63,9 @@ worry if you don't know mevn-cli or git. We will teach you what you need to know
 * What is your experience programming?  Tell us about something you have
   created.
 
-* What is your experience with Python?  What are your favorite features of
-  Python that are lacking in most other common programming languages?  What,
-  in your opinion, is the most advanced Python language feature or standard
+* What is your experience with JavaScript?  What are your favorite features of
+  JavaScript that are lacking in most other common programming languages?  What,
+  in your opinion, is the most advanced JavaScript language feature or standard
   library functionality that you have used?
 
 * What is your favorite feature of mevn-cli?  Demonstrate it here with a cool example.
