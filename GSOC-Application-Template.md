@@ -1,5 +1,5 @@
 
-Be sure to read through the [GSoC 2019 Student Instructions](https://google.github.io/gsocguides/student/) first!
+Be sure to read through the [GSoC Student Instructions](https://google.github.io/gsocguides/student/) first!
 
 Writing your proposal
 ---------------------
@@ -10,7 +10,7 @@ https://summerofcode.withgoogle.com.
 If you want, you can start a wiki page to work on your proposal at
 https://github.com/madlabsinc/mevn-cli.  If you add your proposal there, we will
 help you edit it and provide feedback (though understand that we will not help
-you write it). To maintain a consistent naming scheme, title your application: "GSoC 2019 Application <Your Name>: <Project
+you write it). To maintain a consistent naming scheme, title your application: "GSoC 2020 Application <Your Name>: <Project
 Name>". 
 Note that your final application must be submitted at
 https://summerofcode.withgoogle.com, so do not worry about the formatting of your
@@ -29,7 +29,7 @@ You should include the following information in your proposal:
 Title
 -----
 
-Please use a succinct title that describes your proposal. **Do not include the words "GSoC", "2019", or your name in the proposal title.**
+Please use a succinct title that describes your proposal. **Do not include the words "GSoC", "2020", or your name in the proposal title.**
 
 About You
 --------------
